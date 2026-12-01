@@ -32,9 +32,6 @@
           "shipping",
           "faq"
         ]
-      },
-      {
-        "sourceRef": "DeweyMarco/acme-coffee-api-docs"
       }
     ],
     "global": {
