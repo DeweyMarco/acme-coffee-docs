@@ -6,9 +6,8 @@
     "description": "Browse coffees and place orders."
   },
   "servers": [
-    { "url": "https://acme-coffee-orders-api.dewey-marco.workers.dev/v1" }
+    { "url": "https://api.acme-coffee.example/v1" }
   ],
-  "security": [{ "apiKey": [] }],
   "paths": {
     "/coffees": {
       "get": {
@@ -57,7 +56,6 @@
     }
   },
   "components": {
-    "securitySchemes": { "apiKey": { "type": "apiKey", "in": "header", "name": "X-API-Key", "description": "Your Acme Coffee API key.", "x-default": "acme_test_7dfcfcf686eb1f64645aa33b" } },
     "schemas": {
       "Coffee": {
         "type": "object",
