@@ -32,7 +32,8 @@
           "shipping",
           "faq"
         ]
-      }
+      },
+      { "group": "API reference", "openapi": "api-reference/openapi.json" }
     ],
     "global": {
       "anchors": [
@@ -74,5 +75,6 @@
     "socials": {
       "github": "https://github.com/DeweyMarco/acme-coffee-docs"
     }
-  }
+  },
+  "api": { "examples": { "languages": ["bash", "javascript", "python"] } }
 }
