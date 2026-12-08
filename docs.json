@@ -38,6 +38,9 @@
         "pages": [
           "groups-test-a"
         ]
+      },
+      {
+        "sourceRef": "DeweyMarco/acme-coffee-api-docs"
       }
     ],
     "global": {
