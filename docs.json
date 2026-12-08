@@ -74,5 +74,19 @@
     "socials": {
       "github": "https://github.com/DeweyMarco/acme-coffee-docs"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/old/test-guide.pdf",
+      "destination": "/assets/test-guide.pdf"
+    },
+    {
+      "source": "/old/test-page-guide.pdf",
+      "destination": "/quickstart"
+    },
+    {
+      "source": "/old/test-page",
+      "destination": "/quickstart"
+    }
+  ]
 }
