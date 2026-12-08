@@ -87,6 +87,22 @@
     {
       "source": "/old/test-page",
       "destination": "/quickstart"
+    },
+    {
+      "source": "/old/test-page.mdx",
+      "destination": "/quickstart"
+    },
+    {
+      "source": "/old/test-page.html",
+      "destination": "/quickstart"
+    },
+    {
+      "source": "/old/test-data.json",
+      "destination": "/quickstart"
+    },
+    {
+      "source": "/legacy-test/:slug*",
+      "destination": "/quickstart"
     }
   ]
 }
