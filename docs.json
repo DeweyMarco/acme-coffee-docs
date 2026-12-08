@@ -12,6 +12,7 @@
     "groups": [
       {
         "group": "Getting started",
+        "public": true,
         "pages": [
           "index",
           "quickstart"
@@ -19,6 +20,7 @@
       },
       {
         "group": "Brewing guides",
+        "public": true,
         "pages": [
           "brewing/french-press",
           "brewing/pour-over",
