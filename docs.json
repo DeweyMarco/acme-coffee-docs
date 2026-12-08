@@ -32,12 +32,6 @@
           "shipping",
           "faq"
         ]
-      },
-      {
-        "group": "Team notes",
-        "pages": [
-          "groups-test-a"
-        ]
       }
     ],
     "global": {
