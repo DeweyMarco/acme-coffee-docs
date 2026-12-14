@@ -74,5 +74,211 @@
     "socials": {
       "github": "https://github.com/DeweyMarco/acme-coffee-docs"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/legacy/home",
+      "destination": "/"
+    },
+    {
+      "source": "/legacy/welcome",
+      "destination": "/"
+    },
+    {
+      "source": "/legacy/about",
+      "destination": "/"
+    },
+    {
+      "source": "/legacy/start",
+      "destination": "/quickstart"
+    },
+    {
+      "source": "/legacy/getting-started",
+      "destination": "/quickstart"
+    },
+    {
+      "source": "/legacy/setup",
+      "destination": "/quickstart"
+    },
+    {
+      "source": "/legacy/press",
+      "destination": "/brewing/french-press"
+    },
+    {
+      "source": "/legacy/frenchpress",
+      "destination": "/brewing/french-press"
+    },
+    {
+      "source": "/legacy/french-press-guide",
+      "destination": "/brewing/french-press"
+    },
+    {
+      "source": "/legacy/pourover",
+      "destination": "/brewing/pour-over"
+    },
+    {
+      "source": "/legacy/drip",
+      "destination": "/brewing/pour-over"
+    },
+    {
+      "source": "/legacy/v60",
+      "destination": "/brewing/pour-over"
+    },
+    {
+      "source": "/legacy/coldbrew",
+      "destination": "/brewing/cold-brew"
+    },
+    {
+      "source": "/legacy/iced",
+      "destination": "/brewing/cold-brew"
+    },
+    {
+      "source": "/legacy/cold-brew-guide",
+      "destination": "/brewing/cold-brew"
+    },
+    {
+      "source": "/legacy/plans",
+      "destination": "/subscriptions"
+    },
+    {
+      "source": "/legacy/membership",
+      "destination": "/subscriptions"
+    },
+    {
+      "source": "/legacy/join",
+      "destination": "/subscriptions"
+    },
+    {
+      "source": "/legacy/delivery",
+      "destination": "/shipping"
+    },
+    {
+      "source": "/legacy/ship",
+      "destination": "/shipping"
+    },
+    {
+      "source": "/legacy/shipping-info",
+      "destination": "/shipping"
+    },
+    {
+      "source": "/legacy/help",
+      "destination": "/faq"
+    },
+    {
+      "source": "/legacy/questions",
+      "destination": "/faq"
+    },
+    {
+      "source": "/legacy/faq-old",
+      "destination": "/faq"
+    },
+    {
+      "source": "/legacy/home-2",
+      "destination": "/"
+    },
+    {
+      "source": "/legacy/welcome-2",
+      "destination": "/"
+    },
+    {
+      "source": "/legacy/about-2",
+      "destination": "/"
+    },
+    {
+      "source": "/legacy/start-2",
+      "destination": "/quickstart"
+    },
+    {
+      "source": "/legacy/getting-started-2",
+      "destination": "/quickstart"
+    },
+    {
+      "source": "/legacy/setup-2",
+      "destination": "/quickstart"
+    },
+    {
+      "source": "/legacy/press-2",
+      "destination": "/brewing/french-press"
+    },
+    {
+      "source": "/legacy/frenchpress-2",
+      "destination": "/brewing/french-press"
+    },
+    {
+      "source": "/legacy/french-press-guide-2",
+      "destination": "/brewing/french-press"
+    },
+    {
+      "source": "/legacy/pourover-2",
+      "destination": "/brewing/pour-over"
+    },
+    {
+      "source": "/legacy/drip-2",
+      "destination": "/brewing/pour-over"
+    },
+    {
+      "source": "/legacy/v60-2",
+      "destination": "/brewing/pour-over"
+    },
+    {
+      "source": "/legacy/coldbrew-2",
+      "destination": "/brewing/cold-brew"
+    },
+    {
+      "source": "/legacy/iced-2",
+      "destination": "/brewing/cold-brew"
+    },
+    {
+      "source": "/legacy/cold-brew-guide-2",
+      "destination": "/brewing/cold-brew"
+    },
+    {
+      "source": "/legacy/plans-2",
+      "destination": "/subscriptions"
+    },
+    {
+      "source": "/legacy/membership-2",
+      "destination": "/subscriptions"
+    },
+    {
+      "source": "/legacy/join-2",
+      "destination": "/subscriptions"
+    },
+    {
+      "source": "/legacy/delivery-2",
+      "destination": "/shipping"
+    },
+    {
+      "source": "/legacy/ship-2",
+      "destination": "/shipping"
+    },
+    {
+      "source": "/legacy/shipping-info-2",
+      "destination": "/shipping"
+    },
+    {
+      "source": "/legacy/help-2",
+      "destination": "/faq"
+    },
+    {
+      "source": "/legacy/questions-2",
+      "destination": "/faq"
+    },
+    {
+      "source": "/legacy/faq-old-2",
+      "destination": "/faq"
+    },
+    {
+      "source": "/legacy/home-3",
+      "destination": "/"
+    },
+    {
+      "source": "/legacy/welcome-3",
+      "destination": "/"
+    },
+    {
+      "source": "/legacy/brewing/:slug*",
+      "destination": "/brewing/:slug*"
+    }
+  ]
 }
